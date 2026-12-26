@@ -1,0 +1,4 @@
+method,P@1,Recall@3,MRR,nDCG@5,ms
+TF-IDF,1.0,1.0,1.0,1.0,0.26
+BM25,1.0,1.0,1.0,1.0,0.015
+SentenceTransformer,1.0,1.0,1.0,1.0,67.501

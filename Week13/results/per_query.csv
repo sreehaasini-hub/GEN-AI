@@ -1,0 +1,31 @@
+method,query_id,type,query,top3,relevant,ms,P@1,Recall@3,MRR,nDCG@5
+TF-IDF,Q1,Python,What is Python used for?,D1 D7,D1,0.7769999938318506,1,1.0,1.0,1.0
+TF-IDF,Q2,ML,What is machine learning?,D2 D3,D2,0.24137500440701842,1,1.0,1.0,1.0
+TF-IDF,Q3,DL,How do neural networks work?,D3,D3,0.21025000023655593,1,1.0,1.0,1.0
+TF-IDF,Q4,NLP,How can computers understand human language?,D4 D10 D2,D4,0.20345801021903753,1,1.0,1.0,1.0
+TF-IDF,Q5,RAG,What is retrieval augmented generation?,D5,D5,0.1988340081879869,1,1.0,1.0,1.0
+TF-IDF,Q6,TFIDF,How is word importance calculated?,D6,D6,0.19600000814534724,1,1.0,1.0,1.0
+TF-IDF,Q7,BM25,Which algorithm ranks search results?,D7 D9,D7,0.19179200171492994,1,1.0,1.0,1.0
+TF-IDF,Q8,Embedding,How are sentences converted into vectors?,D8,D8,0.19129199790768325,1,1.0,1.0,1.0
+TF-IDF,Q9,VectorDB,Where are embeddings stored?,D9 D8,D9,0.1902090007206425,1,1.0,1.0,1.0
+TF-IDF,Q10,LLM,How do large language models generate text?,D10 D5 D4,D10,0.1976249914150685,1,1.0,1.0,1.0
+BM25,Q1,Python,What is Python used for?,D1 D7,D1,0.024834007490426302,1,1.0,1.0,1.0
+BM25,Q2,ML,What is machine learning?,D2 D3,D2,0.013457989552989602,1,1.0,1.0,1.0
+BM25,Q3,DL,How do neural networks work?,D3,D3,0.012666991096921265,1,1.0,1.0,1.0
+BM25,Q4,NLP,How can computers understand human language?,D4 D10 D2,D4,0.021625004592351615,1,1.0,1.0,1.0
+BM25,Q5,RAG,What is retrieval augmented generation?,D5,D5,0.01679100387264043,1,1.0,1.0,1.0
+BM25,Q6,TFIDF,How is word importance calculated?,D6,D6,0.006833011866547167,1,1.0,1.0,1.0
+BM25,Q7,BM25,Which algorithm ranks search results?,D7 D9,D7,0.011374999303370714,1,1.0,1.0,1.0
+BM25,Q8,Embedding,How are sentences converted into vectors?,D8,D8,0.006999995093792677,1,1.0,1.0,1.0
+BM25,Q9,VectorDB,Where are embeddings stored?,D9 D8,D9,0.006457994459196925,1,1.0,1.0,1.0
+BM25,Q10,LLM,How do large language models generate text?,D10 D5 D4,D10,0.025959001504816115,1,1.0,1.0,1.0
+SentenceTransformer,Q1,Python,What is Python used for?,D1 D4 D2,D1,232.27262499858625,1,1.0,1.0,1.0
+SentenceTransformer,Q2,ML,What is machine learning?,D2 D3 D4,D2,159.2171660013264,1,1.0,1.0,1.0
+SentenceTransformer,Q3,DL,How do neural networks work?,D3 D2 D10,D3,4.877792001934722,1,1.0,1.0,1.0
+SentenceTransformer,Q4,NLP,How can computers understand human language?,D4 D10 D2,D4,156.46495900000446,1,1.0,1.0,1.0
+SentenceTransformer,Q5,RAG,What is retrieval augmented generation?,D5 D7 D4,D5,4.601290987920947,1,1.0,1.0,1.0
+SentenceTransformer,Q6,TFIDF,How is word importance calculated?,D6 D4 D8,D6,4.566209012409672,1,1.0,1.0,1.0
+SentenceTransformer,Q7,BM25,Which algorithm ranks search results?,D7 D9 D5,D7,4.437666008016095,1,1.0,1.0,1.0
+SentenceTransformer,Q8,Embedding,How are sentences converted into vectors?,D8 D4 D10,D8,4.801542003406212,1,1.0,1.0,1.0
+SentenceTransformer,Q9,VectorDB,Where are embeddings stored?,D9 D8 D3,D9,96.00745800707955,1,1.0,1.0,1.0
+SentenceTransformer,Q10,LLM,How do large language models generate text?,D10 D5 D4,D10,7.759540996630676,1,1.0,1.0,1.0

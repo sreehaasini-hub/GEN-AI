@@ -1,0 +1,11 @@
+query_id,type,query,relevant
+Q1,Python,What is Python used for?,D1
+Q2,ML,What is machine learning?,D2
+Q3,DL,How do neural networks work?,D3
+Q4,NLP,How can computers understand human language?,D4
+Q5,RAG,What is retrieval augmented generation?,D5
+Q6,TFIDF,How is word importance calculated?,D6
+Q7,BM25,Which algorithm ranks search results?,D7
+Q8,Embedding,How are sentences converted into vectors?,D8
+Q9,VectorDB,Where are embeddings stored?,D9
+Q10,LLM,How do large language models generate text?,D10

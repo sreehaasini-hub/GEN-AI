@@ -1,0 +1,11 @@
+doc_id,text
+D1,"Python is a programming language used for automation data analysis and artificial intelligence."
+D2,"Machine learning is a branch of artificial intelligence that enables computers to learn from data."
+D3,"Deep learning uses neural networks with multiple layers to process complex information."
+D4,"Natural language processing helps computers understand and generate human language."
+D5,"Retrieval augmented generation combines information retrieval with large language models."
+D6,"TF-IDF measures the importance of words in documents using term frequency and inverse document frequency."
+D7,"BM25 is a ranking algorithm used by search engines to retrieve relevant documents."
+D8,"Sentence transformers convert sentences into numerical embeddings for semantic similarity."
+D9,"Vector databases store embeddings and support similarity search."
+D10,"Large language models generate human-like text using patterns learned during training."
